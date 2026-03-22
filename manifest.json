@@ -1,0 +1,33 @@
+{
+    "manifest_version": 3,
+    "name": "News Curator",
+    "version": "1.0",
+    "description": "Salva abas abertas do YouTube em uma playlist escolhida e as fecha.",
+    "permissions": [
+        "tabs",
+        "identity",
+        "storage"
+    ],
+    "host_permissions": [
+        "https://www.googleapis.com/*"
+    ],
+    "icons": {
+        "128": "youtube_logo.png"
+    },
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "Configurar e Salvar",
+        "default_icon": {
+            "128": "youtube_logo.png"
+        }
+    },
+    "background": {
+        "service_worker": "background.js"
+    },
+    "oauth2": {
+        "client_id": "191981388546-8f261mb92be8tevbg7ndl1d31ln25gp8.apps.googleusercontent.com",
+        "scopes": [
+            "https://www.googleapis.com/auth/youtube"
+        ]
+    }
+}
